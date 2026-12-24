@@ -1,0 +1,113 @@
+GLOBAL:
+    LOG_LEVEL: 2
+    GPU_INDICES:
+    - 0
+    RANDOM_SEED: 0
+    ANOMALY_DETECTION: false
+    FILTER_WARNINGS: true
+    METHOD_TYPE: LagrangianCT
+    DATASET_TYPE: R2Gaussian
+MODEL:
+    DENSITY_FALLOFF: constant  # 'constant', 'epanechnikov', or 'gaussian' (truncated at 1/255)
+    CLIP_TO_BOUNDING_BOX: true  # if True, the density is clipped to the dataset's bounding box
+    CALIBRATION:
+        GEOMETRIC: false  # if True, per-detector pose corrections are learned
+        PHOTOMETRIC: null  # null, 'neat' (NeAT tone mapper), or 'ct_ppisp'
+        FUSED: true  # if True, the calibrations use fused CUDA kernels instead of torch
+RENDERER:
+    SCALE_MODIFIER: 1.0
+    APPLY_PHOTOMETRIC_CALIBRATION: true  # if False, inference outputs the ideal line integrals
+TRAINING:
+    LOAD_CHECKPOINT: null
+    MODEL_NAME: paper_configs/r2gaussian/constant/0_chest_50
+    NUM_ITERATIONS: 30_000
+    RUN_VALIDATION: false
+    DATA:
+        PRELOADING_LEVEL: 2  # 2: store training images in VRAM, 1: in RAM, 0: no preloading
+        FIELDS: []
+        PRECOMPUTE_RAYS: false
+        RAYS_TO_DEVICE: false
+    BACKUP:
+        FINAL_CHECKPOINT: true
+        RENDER_TESTSET: true
+        RENDER_TRAINSET: false
+        RENDER_VALSET: false
+        INTERMEDIATE_RENDERINGS: true
+        VISUALIZE_ERRORS: false
+        INTERVAL: -1
+        TRAINING_STATE: false
+    TIMING:
+        ACTIVATE: true
+        INCLUDE_DATALOADING_IN_TOTAL: false
+        INCLUDE_PRETRAINING_IN_TOTAL: false
+        INCLUDE_POSTTRAINING_IN_TOTAL: false
+    WANDB:
+        ACTIVATE: false
+        ENTITY: null
+        PROJECT: lagrangian_ct
+        LOG_IMAGES: true
+        INDEX_VALIDATION: -1
+        INDEX_TRAINING: -1
+        INTERVAL: 1_000
+        SWEEP_MODE:
+            ACTIVE: false
+            START_ITERATION: 999
+            ITERATION_STRIDE: 1_000
+            NUM_IMAGES: -1
+        LOG_PHOTOMETRIC_CALIBRATION: false
+    WRITE_VRAM_STATS: true
+    GUI:
+        ACTIVATE: false
+        RENDER_INTERVAL: 10
+        GUI_STATUS_ENABLED: true
+        GUI_STATUS_INTERVAL: 20
+        SKIP_GUI_SETUP: false
+        FPS_ROLLING_AVERAGE_SIZE: 100
+        MAX_RENDERS_BETWEEN_GUI_UPDATES: 2
+    DENSIFICATION_START_ITERATION: 600  # while official code states 500, densification actually starts at 600 there
+    DENSIFICATION_END_ITERATION: 14_900  # while official code states 15000, densification actually stops at 14900 there
+    DENSIFICATION_INTERVAL: 100
+    DENSIFICATION_GRAD_THRESHOLD: 0.00005
+    DENSIFICATION_PERCENT_DENSE: 0.0364  # primitives up to this fraction of the camera extent are cloned instead of split
+    DENSIFICATION_MAX_PRIMITIVES: 0  # if > 0, densification stops adding primitives at this count, preferring those with the highest gradients
+    DENSIFICATION_MIN_OPACITY: 0.001  # primitives below this opacity are pruned
+    DENSIFICATION_PRESERVE_MASS_ON_CLONE: false  # if True, the original's density is halved as well when cloning; otherwise cloning adds mass like in 3DGS
+    DENSIFICATION_OFFSET_CLONES: false  # if True, duplicates are sampled within the original as in Gaussian Opacity Fields
+    MORTON_ORDERING_INTERVAL: 5_000  # lowering to 2500 or 1000 may improve performance when number of primitives is high
+    MORTON_ORDERING_END_ITERATION: 15_000
+    USE_3D_FILTER: true  # lower-bounds the primitive radii by the size of a pixel at the closest distance to the training cameras
+    INITIALIZATION:
+        IGNORE_DATASET: true  # if True, the point cloud from the dataset will be ignored
+        N_POINTS: 50_000  # number of initial points, drawn from a scrambled Sobol sequence within the scene bounding box until this many survive carving
+        ENABLE_CARVING: true  # removes points that are never in-frustum in any training view
+        CARVING_IN_ALL_FRUSTUMS: false  # removes points not in-frustum in all views
+        CARVING_ENFORCE_ALPHA: true  # removes points that project to a background pixel in any view where the point is in-frustum, i.e., outside the visual hull
+    LOSS:
+        LAMBDA_L1: 0.8  # weight for the per-pixel L1 loss on the optical depth
+        LAMBDA_DSSIM: 0.2  # weight for the DSSIM loss on the optical depth
+        DISABLE_DSSIM_AFTER_DENSIFICATION: true  # sets LAMBDA_DSSIM to zero once densification has ended
+        LAMBDA_TV_REGULARIZATION: 0.02  # weight for the 3D total variation of the density field on a random patch
+        TV_REGULARIZATION_PATCH_SIZE: 32  # edge length of the cubic patch in voxels
+        TV_REGULARIZATION_RESOLUTION: 256  # number of voxels along the largest side of the scene's bounding box
+    OPTIMIZER:
+        LEARNING_RATE_MAX_STEPS: 30_000  # all learning rates decay exponentially from their initial to their final value over this many iterations
+        LEARNING_RATE_MEANS_INIT: 0.0002
+        LEARNING_RATE_MEANS_FINAL: 0.00002
+        LEARNING_RATE_DENSITIES_INIT: 0.05
+        LEARNING_RATE_DENSITIES_FINAL: 0.005
+        LEARNING_RATE_SCALES_INIT: 0.005
+        LEARNING_RATE_SCALES_FINAL: 0.0005
+        LEARNING_RATE_ROTATIONS_INIT: 0.001
+        LEARNING_RATE_ROTATIONS_FINAL: 0.0001
+DATASET:
+    PATH: dataset/ct/r2gaussian/synthetic_dataset/cone_ntrain_50_angle_360/0_chest_cone
+    IMAGE_SCALE_FACTOR: null
+    NORMALIZE_CUBE: null
+    NORMALIZE_RECENTER: false
+    BACKGROUND_COLOR:
+    - 0.0
+    - 0.0
+    - 0.0
+    NEAR_PLANE: 0.2
+    FAR_PLANE: 100.0
+    LOAD_POINT_CLOUD: false

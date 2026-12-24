@@ -1,0 +1,191 @@
+{
+    "defaultFalloff": "gaussian",
+    "models": [
+        { "name": "Chest", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/chest_50.lct", "subtitle": "0.6 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/chest_50.lct", "subtitle": "1.0 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/chest_50.lct", "subtitle": "1.3 MB" }
+        } },
+        { "name": "Foot", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/foot_50.lct", "subtitle": "0.4 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/foot_50.lct", "subtitle": "0.7 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/foot_50.lct", "subtitle": "1.0 MB" }
+        } },
+        { "name": "Head", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/head_50.lct", "subtitle": "0.4 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/head_50.lct", "subtitle": "0.6 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/head_50.lct", "subtitle": "0.8 MB" }
+        } },
+        { "name": "Jaw", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/jaw_50.lct", "subtitle": "0.4 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/jaw_50.lct", "subtitle": "0.5 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/jaw_50.lct", "subtitle": "0.8 MB" }
+        } },
+        { "name": "Pancreas", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/pancreas_50.lct", "subtitle": "0.6 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/pancreas_50.lct", "subtitle": "0.9 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/pancreas_50.lct", "subtitle": "1.2 MB" }
+        } },
+        { "name": "Beetle", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/beetle_50.lct", "subtitle": "0.1 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/beetle_50.lct", "subtitle": "0.2 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/beetle_50.lct", "subtitle": "0.3 MB" }
+        } },
+        { "name": "Bonsai", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/bonsai_50.lct", "subtitle": "0.4 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/bonsai_50.lct", "subtitle": "0.7 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/bonsai_50.lct", "subtitle": "1.1 MB" }
+        } },
+        { "name": "Broccoli", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/broccoli_50.lct", "subtitle": "1.0 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/broccoli_50.lct", "subtitle": "1.6 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/broccoli_50.lct", "subtitle": "2.5 MB" }
+        } },
+        { "name": "Kingsnake", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/kingsnake_50.lct", "subtitle": "0.2 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/kingsnake_50.lct", "subtitle": "0.3 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/kingsnake_50.lct", "subtitle": "0.4 MB" }
+        } },
+        { "name": "Pepper", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/pepper_50.lct", "subtitle": "0.7 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/pepper_50.lct", "subtitle": "1.2 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/pepper_50.lct", "subtitle": "1.8 MB" }
+        } },
+        { "name": "Backpack", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/backpack_50.lct", "subtitle": "0.5 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/backpack_50.lct", "subtitle": "0.8 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/backpack_50.lct", "subtitle": "1.0 MB" }
+        } },
+        { "name": "Engine", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/engine_50.lct", "subtitle": "0.5 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/engine_50.lct", "subtitle": "1.0 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/engine_50.lct", "subtitle": "1.4 MB" }
+        } },
+        { "name": "Mount", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/mount_50.lct", "subtitle": "0.7 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/mount_50.lct", "subtitle": "1.0 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/mount_50.lct", "subtitle": "1.4 MB" }
+        } },
+        { "name": "Present", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/present_50.lct", "subtitle": "0.4 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/present_50.lct", "subtitle": "0.6 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/present_50.lct", "subtitle": "0.7 MB" }
+        } },
+        { "name": "Teapot", "group": "R²-Gaussian, 50 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/teapot_50.lct", "subtitle": "0.1 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/teapot_50.lct", "subtitle": "0.3 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/teapot_50.lct", "subtitle": "0.3 MB" }
+        } },
+        { "name": "Chest", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/chest_25.lct", "subtitle": "0.6 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/chest_25.lct", "subtitle": "1.0 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/chest_25.lct", "subtitle": "1.3 MB" }
+        } },
+        { "name": "Foot", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/foot_25.lct", "subtitle": "0.5 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/foot_25.lct", "subtitle": "0.8 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/foot_25.lct", "subtitle": "1.1 MB" }
+        } },
+        { "name": "Head", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/head_25.lct", "subtitle": "0.4 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/head_25.lct", "subtitle": "0.6 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/head_25.lct", "subtitle": "0.8 MB" }
+        } },
+        { "name": "Jaw", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/jaw_25.lct", "subtitle": "0.4 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/jaw_25.lct", "subtitle": "0.5 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/jaw_25.lct", "subtitle": "0.8 MB" }
+        } },
+        { "name": "Pancreas", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/pancreas_25.lct", "subtitle": "0.6 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/pancreas_25.lct", "subtitle": "0.9 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/pancreas_25.lct", "subtitle": "1.2 MB" }
+        } },
+        { "name": "Beetle", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/beetle_25.lct", "subtitle": "0.1 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/beetle_25.lct", "subtitle": "0.2 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/beetle_25.lct", "subtitle": "0.3 MB" }
+        } },
+        { "name": "Bonsai", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/bonsai_25.lct", "subtitle": "0.4 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/bonsai_25.lct", "subtitle": "0.7 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/bonsai_25.lct", "subtitle": "1.1 MB" }
+        } },
+        { "name": "Broccoli", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/broccoli_25.lct", "subtitle": "0.9 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/broccoli_25.lct", "subtitle": "1.5 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/broccoli_25.lct", "subtitle": "2.3 MB" }
+        } },
+        { "name": "Kingsnake", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/kingsnake_25.lct", "subtitle": "0.2 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/kingsnake_25.lct", "subtitle": "0.3 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/kingsnake_25.lct", "subtitle": "0.4 MB" }
+        } },
+        { "name": "Pepper", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/pepper_25.lct", "subtitle": "0.6 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/pepper_25.lct", "subtitle": "1.2 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/pepper_25.lct", "subtitle": "1.8 MB" }
+        } },
+        { "name": "Backpack", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/backpack_25.lct", "subtitle": "0.6 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/backpack_25.lct", "subtitle": "0.8 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/backpack_25.lct", "subtitle": "1.1 MB" }
+        } },
+        { "name": "Engine", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/engine_25.lct", "subtitle": "0.6 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/engine_25.lct", "subtitle": "1.0 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/engine_25.lct", "subtitle": "1.4 MB" }
+        } },
+        { "name": "Mount", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/mount_25.lct", "subtitle": "0.7 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/mount_25.lct", "subtitle": "1.1 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/mount_25.lct", "subtitle": "1.5 MB" }
+        } },
+        { "name": "Present", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/present_25.lct", "subtitle": "0.4 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/present_25.lct", "subtitle": "0.6 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/present_25.lct", "subtitle": "0.8 MB" }
+        } },
+        { "name": "Teapot", "group": "R²-Gaussian, 25 views", "variants": {
+            "constant": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/constant/teapot_25.lct", "subtitle": "0.2 MB" },
+            "epanechnikov": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/epanechnikov/teapot_25.lct", "subtitle": "0.3 MB" },
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/teapot_25.lct", "subtitle": "0.3 MB" }
+        } },
+        { "name": "Ceramic Coral", "group": "NeAT, uniform 25", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/ceramic_coral_uniform_25.lct", "subtitle": "5.2 MB" }
+        } },
+        { "name": "Orange", "group": "NeAT, uniform 25", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/orange_uniform_25.lct", "subtitle": "16.7 MB" }
+        } },
+        { "name": "Pepper", "group": "NeAT, uniform 25", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/pepper_uniform_25.lct", "subtitle": "4.3 MB" }
+        } },
+        { "name": "Pomegranate", "group": "NeAT, uniform 25", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/pomegranate_uniform_25.lct", "subtitle": "2.2 MB" }
+        } },
+        { "name": "Teapot", "group": "NeAT, uniform 25", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/teapot_uniform_25.lct", "subtitle": "3.6 MB" }
+        } },
+        { "name": "Textile Flower", "group": "NeAT, uniform 25", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/textile_flower_uniform_25.lct", "subtitle": "9.1 MB" }
+        } },
+        { "name": "Ceramic Coral", "group": "NeAT, limited 80", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/ceramic_coral_limited_80.lct", "subtitle": "4.0 MB" }
+        } },
+        { "name": "Orange", "group": "NeAT, limited 80", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/orange_limited_80.lct", "subtitle": "17.1 MB" }
+        } },
+        { "name": "Pepper", "group": "NeAT, limited 80", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/pepper_limited_80.lct", "subtitle": "3.7 MB" }
+        } },
+        { "name": "Pomegranate", "group": "NeAT, limited 80", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/pomegranate_limited_80.lct", "subtitle": "2.1 MB" }
+        } },
+        { "name": "Teapot", "group": "NeAT, limited 80", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/teapot_limited_80.lct", "subtitle": "3.2 MB" }
+        } },
+        { "name": "Textile Flower", "group": "NeAT, limited 80", "variants": {
+            "gaussian": { "url": "https://huggingface.co/datasets/fhahlbohm/lct/resolve/main/gaussian/textile_flower_limited_80.lct", "subtitle": "9.8 MB" }
+        } }
+    ]
+}
